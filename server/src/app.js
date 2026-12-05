@@ -6,12 +6,18 @@ import rateRoutes from "./routes/rateRouters.js";
 import conversionRoutes from "./routes/conversionRoutes.js";
 
 const app = express();
+
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://jnn-2550.github.io",
+];
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: allowedOrigins,
   }),
 );
 
+app.use(express.json());
 app.get('/', (req,res)=> {
   res.send("Welcome to CurrencyX API. Use /api/currencies to get the list of currencies and /api/rates to get the exchange rates.");
 });
