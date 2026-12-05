@@ -1,16 +1,68 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# CurrencyX
 
-Currently, two official plugins are available:
+A full-stack currency conversion application
+built using React, Vite, Node.js and Express.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Overview
 
-## React Compiler
+CurrencyX allows users to convert currencies
+using exchange rates obtained through an external
+exchange-rate API.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+### Frontend
+- React
+- Vite
+- JavaScript (JSX)
+- CSS
+- Fetch API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- Node.js
+- Express.js
+- JavaScript
+- REST API
+
+### Database
+- MySQL (planned integration)
+
+## Current Features
+
+- Currency selection
+- Amount input
+- Currency swapping
+- Real-time API conversion requests
+- Conversion results
+- Frontend and backend integration
+
+## Project Structure
+
+- client/ - React frontend
+- server/ - Express backend
+
+## Running the Application
+
+### Backend
+Navigate to the backend directory and install
+its dependencies.
+
+Run the backend using its configured npm script.
+
+### Frontend
+Navigate to the client directory.
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+## Project Status
+
+Frontend and backend integration implemented.
+MySQL conversion history and favourites are
+planned for the next development phase.
